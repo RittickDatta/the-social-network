@@ -1,0 +1,2 @@
+# ADR-014 — Friendship-only scope
+Status: accepted user direction. Replaces former mode isolation and disclosure decisions. One account/profile; remove mode switching, Work, Dating, matching and disclosure. Keep modular boundaries, shared components, geography and payment readiness without speculative mode abstraction. Progressive onboarding and enhanced photo posts are core. No implementation verified.

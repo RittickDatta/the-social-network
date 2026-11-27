@@ -1,0 +1,6 @@
+# Open decisions — owner approval required
+- Routine email login means email/password or magic link? Retain email recovery? Device-specific PIN versus WebAuthn/passkey sync semantics; unfamiliar network threshold; Twilio India routing/registration; email provider; hosting, Neon/Supabase, versions and budgets.
+- Essential profile fields (display name, DOB, coarse location proposed), completion field weights/skip semantics, reminder timing/timezone and in-app delivery, age/legal/retention/support recycled numbers.
+- Discovery/visibility defaults, radius bounds, location provider, distance bands, travel priority. Post audience default, reaction cardinality, caption/comment limits, hashtags, friend tag approval default, location granularity, max five photos/10 MB/1600px proposed, HEIC/alt text, moderation and retention.
+- Unfriend/block history access, archive/search, privacy extras and passkeys sequencing; confirm deferrals. Billing one-time vs recurring, regional pricing, grandfathering, country proof, provider eligibility/minimums, refunds/disputes. No billing implementation now.
+- Repo audit, actual velocity, release criteria and operational capacity. No external approvals assumed.

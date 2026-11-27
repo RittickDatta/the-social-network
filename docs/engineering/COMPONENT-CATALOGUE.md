@@ -1,0 +1,2 @@
+# Component catalogue
+ProfileAvatar/Card/Header, PhotoUploader, InterestSelector, LocationSelector, VisibilitySelector, ProfileCompletionBar, ReminderPreference, PostComposer/Card, PhotoGallery, FriendTagPicker, LocationTagPicker, CommentThread, ReactionPicker, ConnectionButton, ConversationList/MessageThread/MessageComposer/UnreadBadge, Block/ReportDialog, NotificationList. Reuse within app first; extract shared package when justified. Accessible, responsive, typed contracts; server owns authorization.
