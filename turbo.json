@@ -1,0 +1,30 @@
+{
+  "$schema": "https://turborepo.dev/schema.json",
+  "globalDependencies": [
+    ".node-version",
+    "tsconfig.base.json",
+    "eslint.config.mjs"
+  ],
+  "tasks": {
+    "lint": {
+      "outputs": []
+    },
+    "typecheck": {
+      "outputs": []
+    },
+    "build": {
+      "outputs": [
+        "dist/**"
+      ]
+    },
+    "@social-network/web#build": {
+      "inputs": ["$TURBO_DEFAULT$", ".env", ".env.*"],
+      "env": ["VITE_*", "NODE_ENV"],
+      "outputs": ["dist/**"]
+    },
+    "dev": {
+      "cache": false,
+      "persistent": true
+    }
+  }
+}
