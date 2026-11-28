@@ -1,12 +1,12 @@
 # Product backlog — draft
-All stories unverified; dependencies and readiness must be confirmed against repo.
+INFRA-001 is complete. Confirm dependencies and readiness for the remaining stories against the repository.
 
-The agreed first five stories are INFRA-001, INFRA-002, INFRA-003, AUTH-001, and AUTH-002, in that order. Each remains draft and requires its own plan and approval. Resolve open decisions during refinement of the affected story.
+The agreed first five stories are INFRA-001, INFRA-002, INFRA-003, AUTH-001, and AUTH-002, in that order. INFRA-002 is next for refinement. Each remaining story requires its own plan and approval. Resolve open decisions during refinement of the affected story.
 
 | ID | Story | Dependencies |
 |---|---|---|
-| INFRA-001 | Monorepo setup | Audit complete. Toolchain pins and story plan pending approval. |
-| INFRA-002 | Database and Redis | INFRA-001 |
+| INFRA-001 | Monorepo setup | Completed and verified in [PR #1](https://github.com/RittickDatta/the-social-network/pull/1). |
+| INFRA-002 | Database and Redis | INFRA-001 satisfied. Next for refinement. |
 | INFRA-003 | CI and test harness | INFRA-001, INFRA-002 |
 | AUTH-001 | Registration | INFRA-002, INFRA-003 |
 | AUTH-002 | Email verification | AUTH-001 |
