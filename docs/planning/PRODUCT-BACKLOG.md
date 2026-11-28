@@ -1,9 +1,11 @@
 # Product backlog — draft
 All stories unverified; dependencies and readiness must be confirmed against repo.
 
+The agreed first five stories are INFRA-001, INFRA-002, INFRA-003, AUTH-001, and AUTH-002, in that order. Each remains draft and requires its own plan and approval. Resolve open decisions during refinement of the affected story.
+
 | ID | Story | Dependencies |
 |---|---|---|
-| INFRA-001 | Monorepo setup | Audit |
+| INFRA-001 | Monorepo setup | Audit complete. Toolchain pins and story plan pending approval. |
 | INFRA-002 | Database and Redis | INFRA-001 |
 | INFRA-003 | CI and test harness | INFRA-001, INFRA-002 |
 | AUTH-001 | Registration | INFRA-002, INFRA-003 |
@@ -26,7 +28,6 @@ All stories unverified; dependencies and readiness must be confirmed against rep
 | AUTH-018 | Security dashboard | AUTH-012 |
 | AUTH-019 | Auth security suite | AUTH-014, AUTH-017 |
 | ACCESS-001 | Central free platform access policy | AUTH-002, AUTH-003, AUTH-005 |
-
 | PROFILE-001 | Minimal onboarding | ACCESS-001 |
 | PROFILE-002 | Profile editing and completion | PROFILE-001 |
 | PROFILE-003 | Completion reminders | PROFILE-002 |
@@ -45,3 +46,11 @@ All stories unverified; dependencies and readiness must be confirmed against rep
 
 ## Later candidates
 Hashtags, archive/search, travel, advanced privacy, passkeys as approved; billing only after explicit approval. Safety requirements apply throughout, not only SAFE stories. Dependencies are draft and must be refined; implement block/visibility primitives before exposing social endpoints.
+
+## Security dependency gaps
+
+Resolve these draft dependency gaps before implementing the affected stories. During refinement, identify which story delivers each prerequisite and include negative authorization tests.
+
+- **ACCESS-001 and PROFILE-001.** Define how a verified account reaches onboarding while age and active-profile checks still restrict social capabilities. Specify restricted routes, handling for underage accounts, and tests for bypass through alternate routes.
+- **SAFE-001 and social endpoints.** The table omits SAFE-001 prerequisites for GEO-001, SOCIAL-001, MEDIA-002 delivery, POST-001 through POST-004, and MSG-001. Agree where shared block and visibility primitives land so the applicable server-side checks are available in each affected story. Cover blocked discovery, friendship actions and sends, private media and posts, and tags that must preserve the original audience.
+- **AUTH-001 and later rate limiting and conflict support.** AUTH-016 and AUTH-015 depend on registration. Define the baseline throttling, anti-enumeration, and safe support response AUTH-001 needs before implementation, including how later stories extend those protections.
